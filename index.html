@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paulo Henrique Tolotti — Desenvolvedor de Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ 
+<!-- [A11Y FIX] Skip link para pular navegação (WCAG 2.4.1) -->
+<a href="#main-content" class="sr-only" style="position:absolute;top:0;left:0;padding:0.5rem 1rem;background:var(--accent);color:#0a0a0b;font-family:var(--mono);font-size:0.9375rem;z-index:200;border-radius:0 0 0.25rem 0;">
+  Pular para o conteúdo
+</a>
+<a href="#main-content" style="position:absolute;top:-2.5rem;left:0;padding:0.5rem 1rem;background:var(--accent);color:#0a0a0b;font-family:var(--mono);font-size:0.9375rem;z-index:200;border-radius:0 0 0.25rem 0;transition:top 0.2s;" onfocus="this.style.top='0'" onblur="this.style.top='-2.5rem'">
+  Pular para o conteúdo
+</a>
+ 
+<!-- [A11Y FIX] aria-label na nav (WCAG 1.3.1) -->
+<nav aria-label="Navegação principal">
+  <a class="nav-logo" href="#home" aria-label="Paulo Henrique Tolotti — Início">PHT.</a>
+  <ul class="nav-links" id="nav-menu" role="list">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <!-- [A11Y FIX] Botão hamburger com aria-expanded (WCAG 4.1.2) -->
+  <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu de navegação">
+    &#9776;
+  </button>
+</nav>
+ 
+<main id="main-content">
+ 
+<!-- HOME -->
+<!-- [A11Y FIX] aria-labelledby nas sections (WCAG 1.3.1) -->
+<section id="home" aria-labelledby="home-titulo">
+  <div class="home-bg-text" aria-hidden="true">PHT</div>
+  <div class="home-grid">
+    <p class="home-label fade-in">Desenvolvedor de Software</p>
+    <h1 id="home-titulo" class="fade-in" style="transition-delay:0.1s">
+      Paulo<br><em>Henrique</em><br>Tolotti
+    </h1>
+    <p class="tagline fade-in" style="transition-delay:0.2s">
+      Software sob medida.
+    </p>
+    <div class="cta-row fade-in" style="transition-delay:0.3s">
+      <a href="#contato" class="btn-primary">Fale comigo &rarr;</a>
+      <a href="#servicos" class="btn-secondary">Ver serviços</a>
+    </div>
+  </div>
+</section>
+ 
+<!-- SERVIÇOS -->
+<section id="servicos" aria-labelledby="servicos-titulo">
+  <div class="section-header fade-in">
+    <p class="section-tag" aria-hidden="true">O que eu faço</p>
+    <h2 id="servicos-titulo">Serviços</h2>
+  </div>
+  <div class="services-grid">
+    <div class="service-card fade-in" style="transition-delay:0.05s">
+      <p class="service-num" aria-hidden="true">01</p>
+      <span class="service-icon" aria-hidden="true"><img src="img/settings.png" alt=""></span>
+      <h3 class="service-title">Sistemas Web</h3>
+      <p class="service-desc">Desenvolvimento de sistemas web sob demanda adaptados à realidade do seu negócio.</p>
+      <div class="service-tags" aria-label="Tecnologias: Python, Node.js, React">
+        <span class="tag">Python</span>
+        <span class="tag">Java</span>
+        <span class="tag">JavaScript</span>
+      </div>
+    </div>
+    <div class="service-card fade-in" style="transition-delay:0.1s">
+      <p class="service-num" aria-hidden="true">02</p>
+      <span class="service-icon" aria-hidden="true"><img src="img/response.png" alt=""></span>
+      <h3 class="service-title">APIs e Back-end</h3>
+      <p class="service-desc">Criação e integração de APIs para conectar sistemas, automatizar fluxos e escalar operações.</p>
+      <div class="service-tags" aria-label="Tecnologias: REST, FastAPI, Flask">
+        <span class="tag">APIs REST</span>
+        <span class="tag">Mensageria</span>
+      </div>
+    </div>
+    <div class="service-card fade-in" style="transition-delay:0.15s">
+      <p class="service-num" aria-hidden="true">03</p>
+      <span class="service-icon" aria-hidden="true"><img src="./img/database.png" alt=""></span>
+      <h3 class="service-title">Banco de Dados</h3>
+      <p class="service-desc">Modelagem e manutenção de bancos de dados relacionais.</p>
+      <div class="service-tags" aria-label="Tecnologias: PostgreSQL, MySQL">
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">MySQL</span>
+      </div>
+    </div>
+    <div class="service-card fade-in" style="transition-delay:0.2s">
+      <p class="service-num" aria-hidden="true">04</p>
+      <span class="service-icon" aria-hidden="true"><img src="img/chatbot.png" alt=""></span>
+      <h3 class="service-title">IA / Chatbots / RAG</h3>
+      <p class="service-desc">Soluções de inteligência artificial, chatbots inteligentes e pipelines RAG para automatizar atendimento e consultas.</p>
+      <div class="service-tags" aria-label="Tecnologias: LangChain, OpenAI, Pinecone">
+        <span class="tag">LangChain</span>
+        <span class="tag">OpenAI</span>
+        <span class="tag">Pinecone</span>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- PROJETOS -->
+<!-- <section id="projetos" aria-labelledby="projetos-titulo">
+  <div class="section-header fade-in">
+    <p class="section-tag" aria-hidden="true">Portfólio</p>
+    <h2 id="projetos-titulo">Projetos</h2>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card fade-in" style="transition-delay:0.05s">
+      <span class="project-badge">Em breve</span>
+      <h3 class="project-title">Sistema de Help Desk</h3>
+      <p class="project-desc">Plataforma web para gestão de chamados técnicos com abertura de tickets, acompanhamento de status e dashboard de suporte.</p>
+      <div class="project-tech" aria-label="Tecnologias: Python, React, PostgreSQL">
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">React</span>
+        <span class="tech-tag">PostgreSQL</span>
+      </div>
+    </div>
+    <div class="project-card fade-in" style="transition-delay:0.1s">
+      <span class="project-badge">Projeto profissional</span>
+      <h3 class="project-title">Assistente RAG para Consultas</h3>
+      <p class="project-desc">Agente inteligente com recuperação semântica de documentos usando Pinecone e LangChain para respostas contextualizadas.</p>
+      <div class="project-tech" aria-label="Tecnologias: LangChain, Pinecone, FastAPI">
+        <span class="tech-tag">LangChain</span>
+        <span class="tech-tag">Pinecone</span>
+        <span class="tech-tag">FastAPI</span>
+      </div>
+    </div>
+    <div class="project-card fade-in" style="transition-delay:0.15s">
+      <span class="project-badge">Em breve</span>
+      <h3 class="project-title">API de Integração Financeira</h3>
+      <p class="project-desc">Backend para integração entre plataformas de pagamento, emissão de notas fiscais e consolidação de dados financeiros.</p>
+      <div class="project-tech" aria-label="Tecnologias: Node.js, REST API, MySQL">
+        <span class="tech-tag">Node.js</span>
+        <span class="tech-tag">REST API</span>
+        <span class="tech-tag">MySQL</span>
+      </div>
+    </div>
+  </div>
+</section>
+  -->
+<!-- CONTATO -->
+<section id="contato" aria-labelledby="contato-titulo">
+  <div class="contact-layout">
+    <div>
+      <div class="section-header fade-in">
+        <p class="section-tag" aria-hidden="true">Vamos conversar</p>
+        <h2 id="contato-titulo">Contato</h2>
+      </div>
+      <p class="contact-intro fade-in" style="transition-delay:0.1s">
+        Tem um projeto em mente ou quer entender como posso ajudar o seu negócio? Me chame pelo canal que preferir — responderei o mais rápido possível.
+      </p>
+    </div>
+    <div class="contact-links fade-in" style="transition-delay:0.15s">
+      <!-- [A11Y FIX] Links externos com aviso para leitores de tela (WCAG 2.4.4) -->
+      <a href="https://wa.me/5519995874050" class="contact-link" target="_blank" rel="noopener">
+        <span class="contact-link-icon" aria-hidden="true">&#128241;</span>
+        <span class="contact-link-info">
+          <span class="contact-link-label">WhatsApp</span>
+          <span class="contact-link-value">+55 (19) 99587-4050</span>
+        </span>
+        <span class="contact-link-arrow" aria-hidden="true">&#8594;</span>
+        <span class="sr-only">(abre em nova aba)</span>
+      </a>
+      <a href="mailto:paulo@exemplo.com" class="contact-link">
+        <span class="contact-link-icon" aria-hidden="true">&#9993;</span>
+        <span class="contact-link-info">
+          <span class="contact-link-label">E-mail</span>
+          <span class="contact-link-value">paulohtolotti@alumni.usp.br</span>
+        </span>
+        <span class="contact-link-arrow" aria-hidden="true">&#8594;</span>
+      </a>
+      <a href="https://www.linkedin.com/in/paulo-henrique-tolotti/" class="contact-link" target="_blank" rel="noopener">
+        <span class="contact-link-icon" aria-hidden="true">&#128101;</span>
+        <span class="contact-link-info">
+          <span class="contact-link-label">LinkedIn</span>
+          <span class="contact-link-value">Paulo Henrique Tolotti</span>
+        </span>
+        <span class="contact-link-arrow" aria-hidden="true">&#8594;</span>
+        <span class="sr-only">(abre em nova aba)</span>
+      </a>
+    </div>
+  </div>
+</section>
+ 
+</main>
+ 
+<footer>
+  <span class="footer-copy">&copy; 2025 Paulo Henrique Tolotti</span>
+  <span class="footer-status">
+    <!-- [A11Y FIX] Ponto decorativo ocultado de leitores de tela; texto já transmite a info (WCAG 1.4.1) -->
+    <span class="status-dot" aria-hidden="true"></span>
+    Disponível para novos projetos
+  </span>
+</footer>
+ 
+<script>
+  // [A11Y FIX] Fade-in apenas se prefers-reduced-motion permitir
+  const prefersMotion = window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
+  if (prefersMotion) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  } else {
+    document.querySelectorAll('.fade-in').forEach(el => el.classList.add('visible'));
+  }
+ 
+  // [A11Y FIX] Menu hamburger acessível por teclado
+  const toggle = document.getElementById('nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const isOpen = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', isOpen);
+    toggle.setAttribute('aria-label', isOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
+    toggle.innerHTML = isOpen ? '&#10005;' : '&#9776;';
+  });
+  // Fechar menu ao clicar num link
+  menu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Abrir menu de navegação');
+      toggle.innerHTML = '&#9776;';
+    });
+  });
+</script>
+ 
+</body>
+
+
+</html>
